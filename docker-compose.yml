@@ -47,6 +47,7 @@ services:
       - observability
     depends_on:
       - postgresdb
+
   backend:
     build: 
       context: ./backend-service
@@ -75,8 +76,7 @@ services:
     networks:
       - app-network
       - observability
-    depends_on:
-      - backend
+    restart: unless-stopped
 
   nginx-exporter:
     image: nginx/nginx-prometheus-exporter:1.5.1

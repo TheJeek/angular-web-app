@@ -12,7 +12,7 @@ RUN npm ci
 
 COPY . .
 
-RUN ng build
+RUN ng build --configuration production
 
 RUN ls -la /app/dist/frontend-service/browser/
 
