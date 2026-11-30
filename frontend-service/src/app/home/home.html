@@ -1,14 +1,353 @@
-<!-- Home component template -->
-<div class="home-content">
-    <h1>Welcome to the Application</h1>
-  <p>This is the home page content.</p>
-  <p>The navigation elements are handled by the layout component and will appear consistently across all pages.</p>
-
-  <h2>Main Features</h2>
-  <ul>
-    <li>Modern, responsive design</li>
-    <li>Consistent navigation experience</li>
-    <li>Easy content management</li>
-  </ul>
+<div class="portfolio">
+  <!-- Navigation -->
+  <header>
+    <div class="container header-content">
+      <span class="brand-mark">&lt;/&gt;</span>
+      <span>Developer Portfolio</span>
+      <nav class="main-nav">
+        <a href="#projects">Projects</a>
+        <a href="#about">About</a>
+        <a href="#technologies">Technologies</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <a class="button button-primary button-small" href="https://github.com/TheJeek" target="_blank"
+        rel="noopener noreferrer">
+        GitHub ↗
+      </a>
     </div>
+  </header>
 
+  <main>
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="container hero-content">
+
+        <div class="hero-container">
+          <span class="eyebrow">
+            <span class="status-dot"></span>
+            Software Developer
+          </span>
+
+
+          <p class="hero-description">
+            Welcome to my personal project hub. Here I showcase
+            applications, experiments and technical projects
+            I've been working on, from frontend development
+            to backend systems and infrastructure.
+          </p>
+
+          <div class="hero-actions">
+            <a href="#projects" class="button button-primary">
+              Explore my projects <span>↓</span>
+            </a>
+
+            <a href="#about" class="button button-secondary">
+              About me
+            </a>
+          </div>
+
+          <div class="hero-meta">
+
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects-section" id="projects">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-label">01 / Selected work</span>
+            <h2>Projects & applications</h2>
+          </div>
+          <p>
+            A collection of applications, experiments and personal
+            projects. Explore the live versions, source code
+            and technical documentation.
+          </p>
+        </div>
+
+        <div class="project-grid">
+
+          <!-- WebAssembly -->
+          <article class="project-card project-featured">
+            <div class="project-preview wasm-preview">
+              <div class="preview-content">
+                <span class="preview-label">01 / Performance</span>
+                <div class="preview-symbol">WASM</div>
+                <span class="preview-caption">Native performance in the browser</span>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-category">Web Application · Benchmarking</div>
+              <h3>Qt WebAssembly Benchmark</h3>
+              <p>
+                A platform exploring the performance of C++ and Qt
+                applications compiled to WebAssembly, with comparisons
+                between native and browser execution.
+              </p>
+
+              <div class="technology-tags">
+                <span>C++</span>
+                <span>Qt / QML</span>
+                <span>WebAssembly</span>
+                <span>Spring Boot</span>
+                <span>React</span>
+                <span>Typescript</span>
+                <span>Vite</span>
+                <span>PostgreSQL</span>
+                <span>Docker</span>
+                <span>Nginx</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://jeek.abrdns.com/webassembly" target="_blank" rel="noopener noreferrer">
+                  Live application ↗
+                </a>
+                <a href="https://github.com/TheJeek/WebAssemblyProject" target="_blank" rel="noopener noreferrer">
+                  Source code ↗
+                </a>
+                <a href="https://github.com/TheJeek/WebAssemblyProject/tree/master/Documentation" target="_blank"
+                  rel="noopener noreferrer">
+                  Documentation ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project placeholder -->
+          <article class="project-card">
+            <div class="project-preview backend-preview">
+              <div class="preview-content">
+                <span class="preview-label">02 / Integration</span>
+                <div class="preview-symbol"> MediaCritic </div>
+                <span class="preview-caption">Services & Data</span>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-category">Web Application · TMDB Web API</div>
+              <h3>Backend Projects</h3>
+              <p>
+                Backend services, REST APIs and experiments
+                involving application architecture, data processing
+                and integrations.
+              </p>
+
+              <div class="technology-tags">
+                <span>React</span>
+                <span>Typescript</span>
+                <span>Vite</span>
+                <span>Java</span>
+                <span>Spring Boot</span>
+                <span>PostgreSQL</span>
+                <span>Docker</span>
+                <span>Prometheus</span>
+                <span>Grafana</span>
+                <span>Nginx</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://jeek.abrdns.com/mediacritic" target="_blank" rel="noopener noreferrer">
+                  Live application ↗
+                </a>
+                <a href="https://github.com/TheJeek/MediaCritic" target="_blank" rel="noopener noreferrer">
+                  Source code ↗
+                </a>
+                <a href="https://github.com/TheJeek/MediaCritic/tree/main/doc" target="_blank"
+                  rel="noopener noreferrer">
+                  Documentation ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project placeholder -->
+          <article class="project-card">
+            <div class="project-preview infrastructure-preview">
+              <div class="preview-content">
+                <span class="preview-label">03 / Visualization</span>
+                <div class="preview-symbol">Traveling Salesman</div>
+                <span class="preview-caption">Learning & Deployment</span>
+              </div>
+            </div>
+
+            <div class="project-info">
+              <div class="project-category">DevOps · Infrastructure</div>
+              <h3>Infrastructure & Monitoring</h3>
+              <p>
+                Experiments with containerized deployments,
+                monitoring solutions and application infrastructure.
+              </p>
+
+              <div class="technology-tags">
+                <span>C++</span>
+                <span>Qt / QML</span>
+                <span>WebAssembly</span>
+              </div>
+
+              <div class="project-links">
+                <a href="https://jeek.abrdns.com/webassembly/map" target="_blank" rel="noopener noreferrer">
+                  Live application ↗
+                </a>
+                <a href="https://github.com/TheJeek/TSMProject" target="_blank" rel="noopener noreferrer">
+                  Source code ↗
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about-section" id="about">
+      <div class="container about-layout">
+
+        <div>
+          <span class="section-label">02 / About me</span>
+          <h2>Curious about how things work.</h2>
+        </div>
+
+        <div class="about-content">
+          <p>
+            I'm a software developer interested in building
+            applications and understanding the technologies
+            behind them.
+          </p>
+
+          <p>
+            My work spans frontend and backend development,
+            databases, infrastructure and native programming.
+            I enjoy experimenting with different tools,
+            connecting systems and turning ideas into working software.
+          </p>
+
+          <p>
+            This website serves as a central place to document
+            my work and share the projects I'm building.
+          </p>
+
+          <a href="#contact" class="text-link">
+            Get in touch ↗
+          </a>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Technologies -->
+    <section class="section technology-section" id="technologies">
+      <div class="container">
+
+        <div class="section-heading">
+          <div>
+            <span class="section-label">03 / Technologies</span>
+            <h2>Tools of the trade</h2>
+          </div>
+          <p>
+            Technologies and tools I've used across my projects
+            and development experiments.
+          </p>
+        </div>
+
+        <div class="technology-grid">
+
+          <div class="technology-group">
+            <h3>Frontend</h3>
+            <div class="technology-tags">
+              <span>Angular</span>
+              <span>React</span>
+              <span>TypeScript</span>
+              <span>JavaScript</span>
+              <span>HTML</span>
+              <span>SCSS</span>
+            </div>
+          </div>
+
+          <div class="technology-group">
+            <h3>Backend</h3>
+            <div class="technology-tags">
+              <span>Java</span>
+              <span>Spring Boot</span>
+              <span>REST APIs</span>
+              <span>Python</span>
+              <span>C++</span>
+            </div>
+          </div>
+
+          <div class="technology-group">
+            <h3>Infrastructure</h3>
+            <div class="technology-tags">
+              <span>Docker</span>
+              <span>Nginx</span>
+              <span>Linux</span>
+              <span>Prometheus</span>
+              <span>Grafana</span>
+            </div>
+          </div>
+
+          <div class="technology-group">
+            <h3>Databases & other</h3>
+            <div class="technology-tags">
+              <span>PostgreSQL</span>
+              <span>Qt</span>
+              <span>QML</span>
+              <span>WebAssembly</span>
+              <span>Git</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+
+          <span class="section-label">04 / Contact</span>
+          <h2>Have a question or an interesting idea?</h2>
+          <p>
+            Feel free to explore my work, check out my repositories
+            or get in touch.
+          </p>
+
+          <div class="contact-actions">
+            <a class="button button-primary" href="mailto:thejeek1@gmail.com">
+              Send me an email ↗
+            </a>
+
+            <a class="button button-secondary" href="https://github.com/TheJeek" target="_blank"
+              rel="noopener noreferrer">
+              Visit GitHub ↗
+            </a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <a class="brand" href="#home">
+        <span class="brand-mark">&lt;/&gt;</span>
+        <span>Developer Portfolio</span>
+      </a>
+
+      <span>© Built with Angular & SCSS</span>
+
+      <a href="#home">Back to top ↑</a>
+    </div>
+  </footer>
+
+</div>

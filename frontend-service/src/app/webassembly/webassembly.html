@@ -1,0 +1,134 @@
+<div class="webassembly-page">
+    <title>Qt WebAssembly Benchmark Project</title>
+    <header>
+        <div class="shell nav">
+            <div class="brand"><span class="brand-mark">Qt</span><span>WebAssembly Benchmark Project</span></div>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero shell">
+            <div class="eyebrow">C++ · Qt · WebAssembly</div>
+            <h1>Native performance.<br><span>WebAssembly delivery.</span></h1>
+            <p class="lead">
+                This project demonstrates how Qt-based applications can be compiled and deployed to
+                WebAssembly (WASM), then benchmarked against native desktop builds. It brings together
+                algorithmic benchmarks, a web frontend, a REST backend and a database in one system.
+            </p>
+            <div class="actions">
+                <a class="button primary" href="https://jeek.abrdns.com/webassembly" target="_blank"
+                    rel="noopener noreferrer">
+                    Open cloud application <span class="arrow">↗</span>
+                </a>
+                <a class="button primary" href="https://github.com/TheJeek/WebAssemblyProject" target="_blank"
+                    rel="noopener noreferrer">
+                    Open Github Repository <span class="arrow">↗</span>
+                </a>
+                <a class="stat">Explore the project <span class="arrow">↓</span></a>
+            </div>
+            <div class="stats" aria-label="Project highlights">
+                <div class="stat"><strong>Native vs. WASM</strong><span>Performance comparison</span></div>
+                <div class="stat"><strong>Qt / C++ / QML</strong><span>Benchmark application</span></div>
+                <div class="stat"><strong>Full-stack system</strong><span>React, Spring Boot and PostgreSQL</span></div>
+            </div>
+        </section>
+
+        <section class="shell" id="architecture">
+            <div class="section-heading">
+                <h2>System overview</h2>
+                <p>A web-based platform for running and examining compiled Qt WebAssembly modules.</p>
+            </div>
+            <div class="architecture">
+                <div class="node"><span class="tag">Frontend</span><b>React + Vite</b><span>Loads WASM modules, provides
+                        the communication interface and calls the backend REST API.</span></div>
+                <div class="node"><span class="tag">Backend</span><b>Spring Boot REST API</b><span>Manages dynamic
+                        WebAssembly module storage and provides application endpoints.</span></div>
+                <div class="node"><span class="tag">Database</span><b>PostgreSQL</b><span>Database service integrated
+                        into the Docker Compose deployment.</span></div>
+            </div>
+        </section>
+
+        <section class="shell" id="projects">
+            <div class="section-heading">
+                <h2>Project structure</h2>
+                <p>The repository is organized into the web platform and Qt benchmark applications.</p>
+            </div>
+            <div class="grid">
+                <article class="card">
+                    <span class="folder">/WASMWebApp</span>
+                    <h3>WASMWebApp — Web application</h3>
+                    <p>The web platform used to deploy, load and interact with WebAssembly modules.</p>
+                    <ul>
+                        <li><strong>Backend:</strong> Spring Boot REST API for managing dynamic WASM module storage.
+                        </li>
+                        <li><strong>Frontend:</strong> React (Vite) application that loads and interacts with WASM
+                            modules through a dedicated communication interface, and communicates with the backend
+                            through REST APIs.</li>
+                        <li><strong>Docker Compose:</strong> Defines containers and networks for the frontend (local and
+                            production), backend and PostgreSQL database.</li>
+                        <li><strong>Scripts:</strong> <code>deploy-dev.sh</code> for local deployment and
+                            <code>deploy-prod.sh</code> for cloud deployment.
+                        </li>
+                    </ul>
+                </article>
+
+                <article class="card">
+                    <span class="folder">/WASMQt</span>
+                    <h3>WASMQt — Qt benchmark project</h3>
+                    <p>A Qt/C++ application adapted for WebAssembly compilation and browser-based execution.</p>
+                    <ul>
+                        <li><strong>Algorithms:</strong> <code>Algorithm.cpp/.h</code> defines the C++ algorithms and
+                            returns collected metrics and results to the user interface.</li>
+                        <li><strong>Communication interface:</strong> Bridges Qt/C++ code and the WebAssembly export
+                            layer.</li>
+                        <li><strong>Metrics:</strong> Execution time, memory usage, recursion depth, stack behaviour and
+                            deployment metadata.</li>
+                        <li><strong>QML:</strong> User interface for configuring algorithm parameters and visualizing
+                            results and characteristics.</li>
+                        <li><strong>Configuration:</strong> Sets stack size for fair native-versus-WASM comparisons,
+                            exposes C++ functions to JavaScript through Emscripten bindings, and enables additional
+                            exported methods for passing strings from JavaScript to Qt/C++.</li>
+                    </ul>
+                </article>
+
+                <article class="card wide">
+                    <span class="folder">Separate GitHub repository</span>
+                    <h3>TSMProject — Additional Qt project</h3>
+                    <p>
+                        TSMProject is maintained in a different GitHub repository. It uses a dedicated
+                        <code>WebAssembly</code> branch adapted specifically for WebAssembly compilation.
+                    </p>
+                    <a class="button primary" href="https://github.com/TheJeek/TSMProject/tree/WebAssembly"
+                        target="_blank" rel="noopener noreferrer">
+                        Open Github Repository <span class="arrow">↗</span>
+                    </a>
+                </article>
+            </div>
+        </section>
+
+        <section class="shell" id="documentation">
+            <div class="section-heading">
+                <h2>Cloud & documentation</h2>
+                <p>Project documentation and supporting materials are maintained alongside the project.</p>
+            </div>
+            <div class="card docs">
+                <div class="docs-icon" aria-hidden="true">⌁</div>
+                <div>
+                    <h3>Documentation folder</h3>
+                    <p>Related diagrams, screenshots and cloud configuration files can be found in
+                        <code>/Documentation/</code>.
+                    </p>
+                    <ul>
+                        <li>Web application screenshots</li>
+                        <li>System diagrams in a C4 Context style, created with PlantUML</li>
+                        <li>Cloud-related files and security group configurations</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="shell">Qt WebAssembly Benchmark Project · Native and WebAssembly performance exploration</div>
+    </footer>
+</div>

@@ -1,17 +1,73 @@
 @use "../abstracts" as *;
 
-:root {
-  --ff-primary: system-ui, sans-serif;
 
-  @each $key, $value in $font-sizes {
-    --fs-#{$key}: #{$value};
-  }
+:root,
+[data-theme="light"] {
+  --color-canvas: #F4FCFC;
+  --color-surface: #FFFFFF;
+  --color-surface-hover: var(--color-canvas);
+  --color-ink: #152121;
+  --color-primary: #008182;
+  --color-on-primary: #F3FCFC;
+  --color-accent: #A65E8F;
+  --color-muted: #536565;
+  --color-accent-soft: rgb(166 94 143 / 12%);
 
-  @each $key, $value in $font-weights {
-    --fw-#{$key}: #{$value};
-  }
+  // Spacing
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
 
-  @each $key, $value in $colors {
-    --clr-#{$key}: #{$value};
-  }
+  // Border radius
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-full: 9999px;
+
+  // Borders
+  --color-border: #d5e2e2;
+  --border-width: 1px;
+
+  // Typography
+  --font-heading: "Ubuntu", sans-serif;
+  --font-body: "Nunito", sans-serif;
+}
+
+[data-theme="dark"] {
+  --color-canvas: #0D1313;
+  --color-surface: #161D1D;
+  --color-surface-hover: var(--color-canvas);
+  --color-ink: #E1F1F0;
+  --color-primary: #80FFFF;
+  --color-on-primary: #101818;
+  --color-accent: #E294C7;
+  --color-muted: #A6BDBC;
+  --color-accent-soft: rgb(226 148 199 / 12%);
+
+  // Spacing
+  --spacing-xs: 0.25rem;
+  --spacing-sm: 0.5rem;
+  --spacing-md: 1rem;
+  --spacing-lg: 1.5rem;
+  --spacing-xl: 2rem;
+  --spacing-2xl: 3rem;
+  --spacing-3xl: 4rem;
+
+  // Border radius
+  --radius-sm: 0.25rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 1rem;
+  --radius-full: 9999px;
+
+  // Borders
+  --color-border: #d5e2e2;
+  --border-width: 1px;
+
+  // Typography
+  --font-heading: "Ubuntu", sans-serif;
+  --font-body: "Nunito", sans-serif;
 }

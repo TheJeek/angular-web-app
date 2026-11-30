@@ -8,7 +8,9 @@
     @media (width > $size) {
       @content;
     }
-  } @else {
+  }
+
+  @else {
     @error '`#{$key}` does not exist in the $breakpoints';
   }
 }

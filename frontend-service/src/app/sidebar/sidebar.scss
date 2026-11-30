@@ -1,9 +1,14 @@
 .sidebar {
-  background-color: #f8f9fa;
-  padding: 1rem;
-  border-right: 1px solid #dee2e6;
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+
+  padding: var(--spacing-md);
+  border-right: var(--border-width) solid var(--color-border);
+
   height: 100%;
   overflow-y: auto;
+
+  font-family: var(--font-body);
 }
 
 .sidebar-nav {
@@ -17,59 +22,74 @@
 }
 
 .sidebar-nav-item {
-  margin-bottom: 0.5rem;
+  margin-bottom: var(--spacing-sm);
 }
 
 .sidebar-nav-link {
-  color: #343a40;
-  text-decoration: none;
-  padding: 0.5rem;
-  border-radius: 0.25rem;
   display: block;
-  transition: background-color 0.2s ease;
+  background-color: var(--color-surface-hover);
+  border: 5px;
+  border-color: var(--color-border);
+  padding: var(--spacing-sm);
+
+  color: var(--color-ink);
+  text-decoration: none;
+  border-radius: var(--radius-sm);
+
+  transition:
+    background-color 0.2s ease,
+    color 0.2s ease;
 
   &:hover {
-    background-color: #e9ecef;
+    background-color: var(--color-surface-hover);
+    color: var(--color-primary);
+  }
+
+  &.active {
+    background-color: var(--color-primary);
+    color: var(--color-on-primary);
   }
 }
 
 .sidebar-content {
-  padding: 1rem;
-}
+  padding: var(--spacing-md);
+  transition:
+    opacity 0.3s ease,
+    visibility 0.3s ease;
 
-.sidebar-content h3 {
-  margin-top: 0;
-  color: #333;
-  border-bottom: 1px solid #eee;
-  padding-bottom: 0.5rem;
-}
+  h3 {
+    margin-top: 0;
+    color: var(--color-ink);
 
-.sidebar-content ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
+    border-bottom: var(--border-width) solid var(--color-border);
+    padding-bottom: var(--spacing-sm);
+  }
 
-.sidebar-content li {
-  margin-bottom: 0.5rem;
-}
+  ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+  }
 
-.sidebar-content a {
-  text-decoration: none;
-  color: #666;
-  display: block;
-  padding: 0.5rem;
-  border-radius: 3px;
-  transition: background-color 0.2s ease;
-}
+  li {
+    margin-bottom: var(--spacing-sm);
+  }
 
-.sidebar-content a:hover {
-  background-color: #e9ecef;
-  color: #333;
-}
+  a {
+    display: block;
+    padding: var(--spacing-sm);
 
-/* Make sure the sidebar content doesn't overflow when collapsed */
-.sidebar-content {
-  transition: opacity 0.3s ease, visibility 0.3s ease;
-}
+    color: var(--color-ink);
+    text-decoration: none;
+    border-radius: var(--radius-sm);
 
+    transition:
+      background-color 0.2s ease,
+      color 0.2s ease;
+
+    &:hover {
+      background-color: var(--color-surface-hover);
+      color: var(--color-primary);
+    }
+  }
+}
